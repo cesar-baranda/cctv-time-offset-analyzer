@@ -26,31 +26,13 @@ La luminosidad no identifica por sí sola un evento solar exacto. Las transicion
 
 ## Flujo
 
-```text
-Seleccionar carpeta
-        |
-        v
-Buscar videos MP4
-        |
-        v
-Extraer muestras cada 10 segundos
-        |
-        +-- Leer reloj con OCR
-        |
-        +-- Medir luminosidad
-        |
-        v
-Interpolar lecturas OCR incompletas
-        |
-        v
-Detectar transiciones de claridad/oscuridad
-        |
-        v
-Comparar con horarios solares
-        |
-        v
-Exportar archivo Excel
-```
+<div align="center">
+
+![Flujo del analizador de desfase CCTV](cctv-desfase-infografia.png)
+
+*Diagrama del proceso de detección y cálculo del desfase horario.*
+
+</div>
 
 ## Archivos generados
 
