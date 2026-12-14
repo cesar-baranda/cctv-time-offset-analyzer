@@ -12,11 +12,6 @@
 
 ---
 
-
-# CCTV Time Offset Analyzer
-
-Herramienta en Python para analizar desfases horarios en videos CCTV mediante OCR y medición de luminosidad.
-
 ## Descripción
 
 El programa procesa videos MP4 y:
